@@ -726,3 +726,677 @@ if not ok then
   end
   if type(gg) == 'table' then gg.alert(message) else print(message) end
 end
+63F0100},
+  {0xA3020C, 0xAA1403E0},
+  {0xA30218, 0x1E602921},
+  {0xA3021C, 0x1E604100},
+  {0xA30278, 0xD63F0100},
+  {0xA30280, 0xAA1403E0},
+  {0xA30288, 0x1E602921},
+  {0xA3028C, 0x1E604100},
+  {0xA33C90, 0x3943A008},
+  {0xA33C94, 0x36000048},
+  {0xA33CE8, 0x941CB64E},
+  {0xA33D20, 0xF9405008},
+  {0xA33D24, 0xB4001268},
+  {0xA33D2C, 0x941CB5A1},
+  {0xA33D30, 0x37001200},
+  {0xA33DD0, 0xF9406A60},
+  {0xA33DD4, 0xB4000080},
+  {0xA33DD8, 0x941C7BB6},
+  {0xA33DDC, 0x1E22000A},
+  {0xA33DE8, 0x1E20414B},
+  {0xA33DF0, 0x5400026C},
+  {0xA33E3C, 0x1E380168},
+  {0xA33E40, 0xF9405260},
+  {0xA33E44, 0x910063A1},
+  {0xA33E48, 0xB9001BA8},
+  {0xA33E4C, 0x941C91F1},
+  {0xA33E74, 0x941C501B},
+  {0xA34164, 0xD63F0100},
+  {0xA34184, 0x941CB52F},
+  {0xA34198, 0x0B1802A2},
+  {0xA3419C, 0x941CB54D},
+  {0xA341A4, 0x6B0002BF},
+  {0xA341B4, 0x941CB543},
+  {0xA34B68, 0x941C8EAA},
+  {0xA34BEC, 0x941C8EC5},
+  {0xA34C10, 0x941C6ABC},
+  {0xA34F88, 0xF9405000},
+  {0xA34F90, 0x141C8DA4},
+  {0xA4C104, 0xB9403008},
+  {0xA4C108, 0x71000D1F},
+  {0xA4C10C, 0x540001C0},
+  {0xA4C144, 0xBD42F800},
+  {0xA4C148, 0x1E251001},
+  {0xA4CE14, 0xA9BE7BFD},
+  {0xA4CE20, 0xB9404408},
+  {0xA4CE28, 0x71000D1F},
+  {0xA4CE2C, 0x5400044B},
+  {0xA4CE30, 0x394B4A69},
+  {0xA4CE34, 0x37000409},
+  {0xA4CE38, 0x39400269},
+  {0xA4CE3C, 0x370003C9},
+  {0xA4CE40, 0xF9400E60},
+  {0xA4CE44, 0xB4000080},
+  {0xA4CE48, 0x941C56CE},
+  {0xA4CE4C, 0x37000340},
+  {0xA4CE54, 0x71000D1F},
+  {0xA4CE58, 0x540002EC},
+  {0xA4CE60, 0x370002A8},
+  {0xA4CE6C, 0x941C5705},
+  {0xA4CE7C, 0x37000368},
+  {0xA4CE84, 0x37000328},
+  {0xA4CEA4, 0xB9403268},
+  {0xA4CEAC, 0x5400022C},
+  {0xA4CF9C, 0x3940D268},
+  {0xA4CFA4, 0x54000341},
+  {0xA4D918, 0xB9403000},
+  {0xA573B8, 0x941C2A46},
+  {0xA57410, 0x710006FF},
+  {0xA57414, 0x540008AB},
+  {0xA5741C, 0x941C3005},
+  {0xA63508, 0xA9BE7BFD},
+  {0xA6350C, 0xF9000BF3},
+  {0xA63510, 0x910003FD},
+  {0xA6352C, 0xF9400260},
+  {0xA63530, 0x941BF9E8},
+  {0xA6353C, 0x7100081F},
+  {0xA6354C, 0x1E600C20},
+  {0xA63554, 0x7100041F},
+  {0xA63558, 0x1E600C20},
+  {0xA6355C, 0xF9400BF3},
+  {0xA63560, 0xA8C27BFD},
+  {0xA63564, 0xD65F03C0},
+  {0xA65004, 0xF94003E0},
+  {0xA65008, 0xB9401135},
+  {0xA65010, 0xB9003E68},
+  {0xA65014, 0x941BF8CB},
+  {0xA65084, 0x1E611800},
+  {0xA65088, 0x9E670101},
+  {0xA65090, 0xFD401A61},
+  {0xA65094, 0x1E602820},
+  {0xB05C50, 0x3940A808},
+  {0xB05C54, 0x7100051F},
+  {0xB05C58, 0x54000501},
+  {0xB05C60, 0xF9400C00},
+  {0xB05C64, 0xB40004A0},
+  {0xB05CA4, 0x1E603900},
+  {0xB05CA8, 0x3940A268},
+  {0xB05CB0, 0x1E602008},
+  {0xB05CB4, 0x540000AD},
+  {0xB05CC8, 0x37000148},
+  {0xB05CE8, 0x941915DE},
+  {0xB05CEC, 0x36000060},
+  {0xB05CF0, 0x52800028},
+  {0xB05CF4, 0x3900A268},
+  {0xB05E00, 0x3940A000},
+  {0xB05E08, 0x3940A400},
+  {0xB98308, 0xB94CD008},
+  {0xB9830C, 0x34000068},
+  {0xB98310, 0x7100191F},
+  {0xB98314, 0x54000121},
+  {0xB98338, 0x3974E009},
+  {0xB98340, 0x37000429},
+  {0xB983C4, 0x7100091F},
+  {0xB983C8, 0x5400038D},
+  {0xB983D4, 0x7100111F},
+  {0xB983D8, 0x54000FA0},
+  {0xB985CC, 0x37000089},
+  {0xB985DC, 0x3973A268},
+  {0xB985E0, 0x3707E9C8},
+  {0xB985E4, 0xBD4CE660},
+  {0xB985E8, 0xBD4D3661},
+  {0xB985EC, 0x1E212000},
+  {0xB985F4, 0xAA1303E0},
+  {0xB98618, 0x141756FE},
+  {0xB9861C, 0xBD4CD660},
+  {0xB98620, 0xBD4CDA61},
+  {0xB98624, 0x1E212000},
+  {0xB9862C, 0xBD4D2660},
+  {0xB98630, 0x1E202008},
+  {0xB98690, 0xAA1303E0},
+  {0xB986B0, 0x141756DC},
+  {0xB9FF40, 0x94173930},
+  {0xB9FF44, 0x52800088},
+  {0xB9FF50, 0xF9066A68},
+  {0xBA16D0, 0x1E212000},
+  {0xBA16D4, 0xBD0CB260},
+  {0xBA16DC, 0xBD4D3261},
+  {0xBA16E0, 0x1E212000},
+  {0xBA16F0, 0x52800061},
+  {0xBA9400, 0x7100051F},
+  {0xBA9404, 0x54000101},
+  {0xBA9408, 0x1E209000},
+  {0xBA9414, 0x5400008B},
+  {0xBA941C, 0x94171489},
+  {0xBA9420, 0x3906E27F},
+  {0xBA9ADC, 0x1E201000},
+  {0xBA9AE8, 0x540000AB},
+  {0xBA9AF8, 0x941712EE},
+  {0xBAA938, 0xF9403000},
+  {0xBAA93C, 0x9416DED5},
+  {0xBAA940, 0xBD410E60},
+  {0xBAA944, 0x1E202008},
+  {0xBAA948, 0x5400018C},
+  {0xBAA960, 0xB9410A68},
+  {0xBAA964, 0x6B08001F},
+  {0xBAA968, 0x5400008A},
+  {0xBAA990, 0xF9400280},
+  {0xBAA998, 0xBD410E61},
+  {0xBAA99C, 0x1E202821},
+  {0xBAA9A8, 0xBD010E61},
+  {0xBAA9F4, 0xBD010260},
+  {0xD79974, 0x940FBF23},
+  {0xD799A0, 0x360001D5},
+  {0xD79AF0, 0x120002A1},
+  {0xEA2F38, 0x39421008},
+  {0xEA2F40, 0x54000301},
+  {0xEA2F50, 0x910023FD},
+  {0xEA2F58, 0x39469408},
+  {0xEA2F64, 0x540000C1},
+  {0xEA2F78, 0x3906967F},
+  {0xEA2F7C, 0x1E204100},
+  {0xEA2F84, 0x940B76A7},
+  {0xEA2F8C, 0x1E204100},
+  {0xEA2F9C, 0x140A9979},
+  {0xEA3204, 0xB9413668},
+  {0xEA3208, 0x11000509},
+  {0xEA3210, 0xB9013669},
+  {0xEA3214, 0x540041EB},
+  {0xEA3218, 0xB0FFB5C8},
+  {0xEC418C, 0x6B0002A8},
+  {0xEC4190, 0x54FFF32D},
+  {0xEC41B8, 0x940A753E},
+}
+local PACKAGE, VERSION, VERSION_CODE = 'com.btdstudio.fishing', '8.0.2', 32811329
+local UINT32 = 4294967296
+local base, targetPid, ready = nil, nil, false
+local states, snapshots = {}, {}
+
+local function fail(message) error(message, 0) end
+local function unsigned(value)
+  local n = tonumber(value)
+  if n == nil then fail('メモリの値を読み取れませんでした。') end
+  return n % UINT32
+end
+
+local function target()
+  local t = gg.getTargetInfo()
+  if type(t) ~= 'table' or t.packageName ~= PACKAGE then
+    fail('GGで「ボク釣り」のプロセスを選択してください。')
+  end
+  if t.versionName ~= VERSION or tonumber(t.versionCode) ~= VERSION_CODE then
+    fail('このスクリプトは、ボク釣り 8.0.2 専用です。')
+  end
+  if t.x64 ~= true or not tonumber(t.pid) or tonumber(t.pid) <= 0 then
+    fail('ARM64の対象プロセスを確認できませんでした。')
+  end
+  if targetPid and tonumber(t.pid) ~= targetPid then
+    fail('ゲームのプロセスが変化しました。スクリプトを再実行してください。')
+  end
+  return t
+end
+
+local function readWords(addresses)
+  local req = {}
+  for i, address in ipairs(addresses) do
+    req[i] = {address = address, flags = gg.TYPE_DWORD}
+  end
+  local values = gg.getValues(req)
+  if type(values) ~= 'table' or #values ~= #req then
+    fail('メモリの読み取りに失敗しました。')
+  end
+  local result = {}
+  for i, v in ipairs(values) do
+    if v.address ~= req[i].address then fail('メモリの読み取り結果が一致しません。') end
+    result[i] = unsigned(v.value)
+  end
+  return result
+end
+
+local function matchesIdentity(candidate)
+  local addresses = {}
+  for i, pair in ipairs(IDENTITY) do addresses[i] = candidate + pair[1] end
+  local ok, words = pcall(readWords, addresses)
+  if not ok then return false end
+  for i, pair in ipairs(IDENTITY) do
+    if words[i] ~= pair[2] then return false end
+  end
+  return true
+end
+
+local function findBase()
+  local ranges = gg.getRangesList()
+  if type(ranges) ~= 'table' then fail('メモリ領域を取得できませんでした。') end
+  local candidates, seen = {}, {}
+  local function add(value)
+    if value > 0 and not seen[value] then
+      seen[value] = true
+      candidates[#candidates + 1] = value
+    end
+  end
+  for _, r in ipairs(ranges) do
+    local name = tostring(r.name or '') .. ' ' .. tostring(r.internalName or '')
+    local isMain = name:find('libmain.so', 1, true) ~= nil
+    local isApk = name:find('.apk', 1, true) ~= nil
+    if (isMain or isApk) and type(r.start) == 'number' then
+      add(r.start)
+      local executable = r.state == 'Xa' or tostring(r.type):find('x', 1, true)
+      if executable then
+        add(r.start - 0x78B000)
+        add(r.start - 0x788000)
+      end
+    end
+  end
+  local valid = {}
+  for _, candidate in ipairs(candidates) do
+    if matchesIdentity(candidate) then valid[#valid + 1] = candidate end
+  end
+  if #valid == 0 then
+    fail('対応するlibmain.soが見つかりません。ゲームのホーム画面まで進めて再実行してください。')
+  end
+  if #valid ~= 1 then fail('対象のメモリを一意に特定できませんでした。') end
+  return valid[1]
+end
+
+local function guard()
+  target()
+  if not base or not matchesIdentity(base) then
+    fail('ゲームメモリ構成が変化しました。再実行してください。')
+  end
+end
+
+-- XAから元の命令を検索し、アドレス末尾が240の全件を対象にする。
+-- LDR D0, [X19,#0x38] = FD401E60h (60 1E 40 FD)
+-- MOV W0, #0          = 52800000h (00 00 80 52)
+-- CMP W8, W8          = 6B08011Fh (1F 01 08 6B)
+-- 「先頭の1つ下」は、最小アドレスの検索結果から+4バイト。
+local function prepareInstantClear()
+  local feature
+  for _, f in ipairs(FEATURES) do
+    if f.dynamic then feature = f break end
+  end
+  if not feature then fail('即クリアの項目がありません。') end
+  if #feature.patches > 0 then return end
+  guard()
+  local previousRanges = gg.getRanges()
+  local ok, result = pcall(function()
+    gg.clearResults()
+    gg.setRanges(gg.REGION_CODE_APP)
+    if gg.searchNumber('FD401E60h', gg.TYPE_DWORD, false,
+        gg.SIGN_EQUAL, 0, -1) ~= true then
+      fail('即クリア：元の命令を検索できませんでした。')
+    end
+    if gg.getResultsCount() == 0 then
+      fail('即クリア：XAに元の命令が見つかりません。すでに変更済みの場合は、元の状態へ戻して再実行してください。')
+    end
+    if gg.refineAddress('240', 0xFFF, gg.TYPE_DWORD,
+        gg.SIGN_EQUAL, 0, -1) ~= true then
+      fail('即クリア：アドレスマスクで絞り込めませんでした。')
+    end
+    local count = gg.getResultsCount()
+    if count == 0 then
+      fail('即クリア：アドレス末尾が240の検索結果がありません。')
+    end
+    local found = gg.getResults(count)
+    if type(found) ~= 'table' or #found ~= count then
+      fail('即クリア：検索結果を取得できませんでした。')
+    end
+    table.sort(found, function(a, b) return a.address < b.address end)
+    local addresses, used = {}, {}
+    for i, v in ipairs(found) do
+      if type(v.address) ~= 'number' or v.address <= 0
+          or v.address % 0x1000 ~= 0x240 or used[v.address] then
+        fail('即クリア：検索結果のアドレスが不正です。')
+      end
+      addresses[i], used[v.address] = v.address, true
+    end
+    local nextAddress = found[1].address + 4
+    addresses[#addresses + 1], used[nextAddress] = nextAddress, true
+    -- 既存機能や対象確認用の命令と重なる場合は書き込まない。
+    for _, f in ipairs(FEATURES) do
+      for _, p in ipairs(f.patches) do
+        if used[base + p.rva] then
+          fail('即クリア：既存機能と変更先が重なっています。')
+        end
+      end
+    end
+    for _, pair in ipairs(IDENTITY) do
+      if used[base + pair[1]] then
+        fail('即クリア：対象確認用の命令と変更先が重なっています。')
+      end
+    end
+    guard()
+    local words = readWords(addresses)
+    local patches = {}
+    for i, v in ipairs(found) do
+      if words[i] ~= 0xFD401E60 then
+        fail('即クリア：検索後に元の命令が変わったため中止しました。')
+      end
+      patches[#patches + 1] = {
+        rva = v.address - base, off = words[i], on = 0x52800000
+      }
+    end
+    patches[#patches + 1] = {
+      rva = nextAddress - base, off = words[#addresses], on = 0x6B08011F
+    }
+    return patches
+  end)
+  local restored, restoreError = pcall(gg.setRanges, previousRanges)
+  gg.clearResults() -- 検索結果は一覧に残さず、復元用データは内部に保持する。
+  if not ok then fail(result) end
+  if not restored then
+    fail('検索範囲を元に戻せませんでした：' .. tostring(restoreError))
+  end
+  guard()
+  feature.patches = result
+end
+
+
+local function modeCount(feature)
+  if feature.modes then
+    if type(feature.modes) ~= 'table' or #feature.modes < 1 then
+      fail('機能が正しくありません。')
+    end
+    return #feature.modes
+  end
+  return 1
+end
+
+local function modeWord(feature, patch, mode)
+  local value
+  if mode == 0 then value = patch.off
+  elseif type(patch.on) == 'table' then value = patch.on[mode]
+  elseif mode == 1 then value = patch.on end
+  if type(value) ~= 'number' or value ~= math.floor(value) or value < 0 or value >= UINT32 then
+    fail(feature.name .. '：変更する命令が不正です。')
+  end
+  return value
+end
+
+local function knownWord(feature, patch, word)
+  for mode = 0, modeCount(feature) do
+    if word == modeWord(feature, patch, mode) then return true end
+  end
+  return false
+end
+
+local function inspect()
+  guard()
+  local addresses = {}
+  for _, f in ipairs(FEATURES) do
+    for _, p in ipairs(f.patches) do addresses[#addresses + 1] = base + p.rva end
+  end
+  local words = readWords(addresses)
+  local nextStates, nextSnapshots, cursor = {}, {}, 1
+  for i, f in ipairs(FEATURES) do
+    local values = {}
+    for j, p in ipairs(f.patches) do
+      local word = words[cursor]
+      cursor = cursor + 1
+      values[j] = word
+      if not knownWord(f, p, word) then
+        fail(f.name .. '：元の命令と一致しません。その他の変更を解除して再実行してください。')
+      end
+    end
+    local state = 'partial'
+    for mode = 0, modeCount(f) do
+      local matches = true
+      for j, p in ipairs(f.patches) do
+        if values[j] ~= modeWord(f, p, mode) then matches = false break end
+      end
+      if matches then state = mode break end
+    end
+    nextStates[i], nextSnapshots[i] = state, values
+  end
+  states, snapshots = nextStates, nextSnapshots
+end
+
+local function writeChecked(changes, beforeWrite)
+  guard()
+  local addresses, before, after, writes = {}, {}, {}, {}
+  for i, change in ipairs(changes) do
+    addresses[i], before[i], after[i] = change.address, change.before, change.after
+    local v = change.after
+    if v >= 2147483648 then v = v - UINT32 end
+    writes[i] = {address = change.address, flags = gg.TYPE_DWORD, value = tostring(v)}
+  end
+  local actual = readWords(addresses)
+  for i, v in ipairs(actual) do
+    if v ~= before[i] then fail('変更前の命令が一致しないため中止しました。') end
+  end
+  guard()
+  if beforeWrite then beforeWrite() end
+  local result = gg.setValues(writes)
+  if result ~= true then fail('メモリの書き込みに失敗しました。') end
+  guard()
+  actual = readWords(addresses)
+  for i, v in ipairs(actual) do
+    if v ~= after[i] then fail('書き込んだ命令の確認に失敗しました。') end
+  end
+end
+
+local function transaction(changes, skipInspect, preflight)
+  guard()
+  local wasPaused = gg.isProcessPaused()
+  if type(wasPaused) ~= 'boolean' then fail('ゲームの停止状態を取得できませんでした。') end
+  local pausedHere = false
+  if not wasPaused then
+    if gg.processPause() ~= true then fail('ゲームを一時停止できませんでした。') end
+    pausedHere = true
+  end
+  local writeAttempted = false
+  local ok, err = pcall(function()
+    if preflight then preflight() end
+    if #changes > 0 then
+      writeChecked(changes, function() writeAttempted = true end)
+    end
+  end)
+  local rollbackError = nil
+  if not ok and writeAttempted then
+    local rolledBack, reason = pcall(function()
+      guard()
+      local addresses = {}
+      for i, change in ipairs(changes) do addresses[i] = change.address end
+      local words = readWords(addresses)
+      local restore = {}
+      for i, change in ipairs(changes) do
+        if words[i] == change.after and change.after ~= change.before then
+          restore[#restore + 1] = {
+            address = change.address, before = change.after, after = change.before
+          }
+        elseif words[i] ~= change.before then
+          fail('変更中に別の命令が書き込まれたため、自動復元を中止しました。')
+        end
+      end
+      if #restore > 0 then writeChecked(restore) end
+    end)
+    if not rolledBack then rollbackError = tostring(reason) end
+  end
+  local resumeError = nil
+  if pausedHere and rollbackError then
+    resumeError = '命令を完全に復元できなかったので、ゲームは一時停止したままです。復元またはゲームの再起動を行ってください。'
+  elseif pausedHere then
+    local same = pcall(target)
+    if same then
+      local resumed, result = pcall(gg.processResume)
+      if not resumed or result ~= true then resumeError = 'GGからゲームを再開してください。' end
+    else
+      resumeError = '選択先が変わったため再開しませんでした。元のプロセスをGGから再開してください。'
+    end
+  end
+  if not ok or resumeError then
+    local message = not ok and tostring(err) or '変更後のゲーム再開に失敗しました。'
+    if rollbackError then message = message .. '\n' .. rollbackError end
+    if resumeError then message = message .. '\n' .. resumeError end
+    fail(message)
+  end
+  if not skipInspect then inspect() end
+  return true
+end
+
+local function setMode(index, mode)
+  inspect()
+  local f = FEATURES[index]
+  if not f or type(mode) ~= 'number' or mode ~= math.floor(mode)
+    or mode < 0 or mode > modeCount(f) then
+    fail('設定が正しくありません。')
+  end
+  if f.dynamic and mode > 0 then
+    prepareInstantClear()
+    inspect()
+  end
+  local changes = {}
+  for j, p in ipairs(f.patches) do
+    local value = modeWord(f, p, mode)
+    if snapshots[index][j] ~= value then
+      changes[#changes + 1] = {address = base + p.rva,
+        before = snapshots[index][j], after = value}
+    end
+  end
+  if #changes > 0 then transaction(changes) end
+  if f.dynamic and mode > 0 then gg.clearResults() end
+  local label = mode == 0 and 'OFF' or (f.modes and f.modes[mode] or 'ON')
+  gg.toast(f.name .. ' ' .. label)
+end
+
+local function toggle(index)
+  inspect()
+  setMode(index, states[index] == 0 and 1 or 0)
+end
+
+local function allOn()
+  prepareInstantClear()
+  inspect()
+  local addresses, before, changes = {}, {}, {}
+  for i, f in ipairs(FEATURES) do
+    local mode = f.allOnMode or modeCount(f)
+    if type(mode) ~= 'number' or mode ~= math.floor(mode)
+      or mode < 1 or mode > modeCount(f) then
+      fail(f.name .. '：すべてONのモードが不正です。')
+    end
+    for j, p in ipairs(f.patches) do
+      local address, current = base + p.rva, snapshots[i][j]
+      local desired = modeWord(f, p, mode)
+      addresses[#addresses + 1], before[#before + 1] = address, current
+      if current ~= desired then
+        changes[#changes + 1] = {
+          address = address, before = current, after = desired
+        }
+      end
+    end
+  end
+  if #changes > 0 then
+    transaction(changes, false, function()
+      guard()
+      local actual = readWords(addresses)
+      for i, value in ipairs(actual) do
+        if value ~= before[i] then
+          fail('変更前の命令が変わったので、すべてONを中止しました。')
+        end
+      end
+    end)
+  end
+  gg.clearResults()
+  gg.toast('すべてONにしました。')
+  return true
+end
+
+local function allOff()
+  guard()
+  local addresses, changes, conflicts = {}, {}, {}
+  for _, f in ipairs(FEATURES) do
+    for _, p in ipairs(f.patches) do addresses[#addresses + 1] = base + p.rva end
+  end
+  local words = readWords(addresses)
+  local cursor = 1
+  for _, f in ipairs(FEATURES) do
+    local conflict, featureChanges = false, {}
+    for _, p in ipairs(f.patches) do
+      if not knownWord(f, p, words[cursor]) then
+        conflict = true
+      elseif words[cursor] ~= p.off then
+        featureChanges[#featureChanges + 1] = {
+          address = base + p.rva, before = words[cursor], after = p.off
+        }
+      end
+      cursor = cursor + 1
+    end
+    if conflict then
+      conflicts[#conflicts + 1] = f.name
+    else
+      for _, change in ipairs(featureChanges) do changes[#changes + 1] = change end
+    end
+  end
+  if #changes > 0 then transaction(changes, true) end
+  if #conflicts > 0 then
+    fail('別の変更があるため、この項目の命令は復元しませんでした：' .. table.concat(conflicts, '、'))
+  end
+  inspect()
+end
+
+local function menu()
+  while true do
+    inspect()
+    local labels = {}
+    for i, f in ipairs(FEATURES) do
+      local status = states[i] == 'partial' and '🟠タップで復元'
+        or (states[i] ~= 0 and ('🟢 ' .. (f.modes and f.modes[states[i]] or 'ON') .. ' ') or '🔴 OFF ')
+      labels[i] = status .. f.name
+    end
+    labels[#FEATURES + 1] = 'すべてON'
+    labels[#FEATURES + 2] = 'すべてオフ'
+    labels[#FEATURES + 3] = '閉じる'
+    labels[#FEATURES + 4] = '終了（すべてOFF）'
+    local choice = gg.choice(labels, nil, 'ボク釣りメニュー')
+    if choice == nil or choice == #FEATURES + 3 then return false end
+    local done = false
+    local ok, err = pcall(function()
+      if choice == #FEATURES + 4 then allOff() done = true
+      elseif choice == #FEATURES + 1 then allOn()
+      elseif choice == #FEATURES + 2 then allOff()
+      elseif FEATURES[choice].modes and states[choice] ~= 'partial' then
+        local f, options = FEATURES[choice], {'🔴 OFF'}
+        for _, mode in ipairs(f.modes) do options[#options + 1] = mode end
+        options[#options + 1] = '戻る'
+        local selected = gg.choice(options, nil, f.name)
+        if selected and selected <= #f.modes + 1 then setMode(choice, selected - 1) end
+      else toggle(choice) end
+    end)
+    if not ok then gg.alert(tostring(err)) end
+    if done then return true end
+  end
+end
+
+local function main()
+  if type(gg) ~= 'table' then fail('GameGuardianから実行してください。') end
+  gg.require('101.1')
+  local info = target()
+  targetPid = tonumber(info.pid)
+  base = findBase()
+  ready = true
+  inspect()
+  gg.setVisible(false)
+  if menu() then return end
+  while true do
+    if gg.isVisible() then
+      gg.setVisible(false)
+      if menu() then return end
+    end
+    gg.sleep(250)
+  end
+end
+
+local ok, err = pcall(main)
+if not ok then
+  local message = tostring(err)
+  if ready then
+    local restored, reason = pcall(allOff)
+    if not restored then
+      message = message .. '\n復元できませんでした：' .. tostring(reason)
+        .. '\n元のゲームを再起動すると、変更した命令は元に戻ります。反映済みのゲーム状態は巻き戻しません。'
+    end
+  end
+  if type(gg) == 'table' then gg.alert(message) else print(message) end
+end
