@@ -1,47 +1,48 @@
 local FEATURES = {
-  {name = "高速周回", patches = {
-    {rva = 0xB98628, off = 0x54FFE78B, on = 0x3707E789},
-    {rva = 0xB98634, off = 0x540002ED, on = 0x14000017},
-    {rva = 0xB985F0, off = 0x54FFE94D, on = 0x3707E949},
-    {rva = 0xB985F8, off = 0x52800021, on = 0x52800061},
-    {rva = 0xBAA994, off = 0x941693DF, on = 0x1E2E1000},
-    {rva = 0xEA2F54, off = 0x1E204008, on = 0x1E2C1008},
-    {rva = 0xEA320C, off = 0x7100751F, on = 0x7100011F},
+  {name = "高速周回",patches = {
+    {rva = 0xB98628,off = 0x54FFE78B,on = 0x3707E789},
+    {rva = 0xB98634,off = 0x540002ED,on = 0x14000017},
+    {rva = 0xB985F0,off = 0x54FFE94D,on = 0x3707E949},
+    {rva = 0xB985F8,off = 0x52800021,on = 0x52800061},
+    {rva = 0xBAA994,off = 0x941693DF,on = 0x1E2E1000},
+    {rva = 0xEA2F54,off = 0x1E204008,on = 0x1E2C1008},
+    {rva = 0xEA320C,off = 0x7100751F,on = 0x7100011F},
   }},
-  {name = "ダメージ強化", modes = {"10倍", "100倍"}, patches = {
-    {rva = 0xA63534, off = 0xB0FFD7C8, on = {0xB0FFD7C8, 0xD2E80B28}},
-    {rva = 0xA63538, off = 0x1E6E1000, on = {0x1E649000, 0x9E670100}},
-    {rva = 0xA63540, off = 0xFD421501, on = {0x1E621001, 0xD2E80888}},
-    {rva = 0xA63544, off = 0xB200E7E8, on = {0xB200E7E8, 0x9E670101}},
-    {rva = 0xA63548, off = 0xF2E7F868, on = {0xF2E7F868, 0xD503201F}},
-    {rva = 0xA63550, off = 0x9E670101, on = {0x1E6F1001, 0x1E65D001}},
+  {name = "ダメージ強化",modes = {"10倍","100倍"},patches = {
+    {rva = 0xA63534,off = 0xB0FFD7C8,on = {0xB0FFD7C8,0xD2E80B28}},
+    {rva = 0xA63538,off = 0x1E6E1000,on = {0x1E649000,0x9E670100}},
+    {rva = 0xA63540,off = 0xFD421501,on = {0x1E621001,0xD2E80888}},
+    {rva = 0xA63544,off = 0xB200E7E8,on = {0xB200E7E8,0x9E670101}},
+    {rva = 0xA63548,off = 0xF2E7F868,on = {0xF2E7F868,0xD503201F}},
+    {rva = 0xA63550,off = 0x9E670101,on = {0x1E6F1001,0x1E65D001}},
   }},
-  {name = "スキル強化", patches = {
-    {rva = 0xA6508C, off = 0x1E617800, on = 0x1E6E1000},
-    {rva = 0xA6500C, off = 0x51000508, on = 0x2A1F03E8},
+  {name = "スキル強化",patches = {
+    {rva = 0xA6508C,off = 0x1E617800,on = 0x1E6E1000},
+    {rva = 0xA6500C,off = 0x51000508,on = 0x2A1F03E8},
   }},
-  {name = "食いつきPerfect", patches = {
-    {rva = 0xBA16D8, off = 0x540000CD, on = 0x14000006},
+  {name = "食いつきパーフェクト", patches = {
+    {rva = 0xBA16D8,off = 0x540000CD,on = 0x14000006},
   }},
-  {name = "建築・増築の待ち時間短縮", patches = {
-    {rva = 0xA30208, off = 0x9E620000, on = 0x1E6E1000},
-    {rva = 0xA3027C, off = 0x9E620000, on = 0x1E6E1000},
+  {name = "建築・増築の一時短縮", patches = {
+    {rva = 0xA30208,off = 0x9E620000,on = 0x1E6E1000},
+    {rva = 0xA3027C,off = 0x9E620000,on = 0x1E6E1000},
   }},
   {name = "ルアー生産即完了", patches = {
-    {rva = 0xB05CAC, off = 0x1E696800, on = 0x2F00E400},
+    {rva = 0xB05CAC,off = 0x1E696800,on = 0x2F00E400},
   }},
   {name = "自動巻き取り", patches = {
-    {rva = 0xA4CE88, off = 0x395DE288, on = 0xB9403268},
-    {rva = 0xA4CE8C, off = 0x7100051F, on = 0x71000D1F},
-    {rva = 0xA4CE90, off = 0x54000121, on = 0x540000A0},
-    {rva = 0xA4CE94, off = 0x395DE688, on = 0x52800068},
-    {rva = 0xA4CE98, off = 0x360000E8, on = 0xB9003268},
-    {rva = 0xA4CE9C, off = 0xAA1303E0, on = 0xBD42DE60},
-    {rva = 0xA4CEA0, off = 0x941C5730, on = 0xBD02E260},
+    {rva = 0xA4CE88,off = 0x395DE288,on = 0xB9403268},
+    {rva = 0xA4CE8C,off = 0x7100051F,on = 0x71000D1F},
+    {rva = 0xA4CE90,off = 0x54000121,on = 0x540000A0},
+    {rva = 0xA4CE94,off = 0x395DE688,on = 0x52800068},
+    {rva = 0xA4CE98,off = 0x360000E8,on = 0xB9003268},
+    {rva = 0xA4CE9C,off = 0xAA1303E0,on = 0xBD42DE60},
+    {rva = 0xA4CEA0,off = 0x941C5730,on = 0xBD02E260},
   }},
-  {name = "店舗コイン即回収", patches = {
-    {rva = 0xA33DEC, off = 0x1E2A2120, on = 0x14000014},
+  {name = "コイン店舗即回収", patches = {
+    {rva = 0xA33DEC,off = 0x1E2A2120,on = 0x14000014},
   }},
+  {name = "即クリア", dynamic = true, patches = {}},
 }
 local IDENTITY = {
   {0x0, 0x464C457F},
@@ -255,13 +256,13 @@ local function target()
     fail('GGで「ボク釣り」のプロセスを選択してください。')
   end
   if t.versionName ~= VERSION or tonumber(t.versionCode) ~= VERSION_CODE then
-    fail('このスクリプトは、添付されたボク釣り 8.0.2 専用です。')
+    fail('このスクリプトは、ボク釣り 8.0.2 専用です。')
   end
   if t.x64 ~= true or not tonumber(t.pid) or tonumber(t.pid) <= 0 then
     fail('ARM64の対象プロセスを確認できませんでした。')
   end
   if targetPid and tonumber(t.pid) ~= targetPid then
-    fail('ゲームのプロセスが変わりました。スクリプトを再実行してください。')
+    fail('ゲームのプロセスが変化しました。スクリプトを再実行してください。')
   end
   return t
 end
@@ -330,15 +331,101 @@ end
 
 local function guard()
   target()
-  if not matchesIdentity(base) then
-    fail('ゲームのメモリ構成が変わりました。再実行してください。')
+  if not base or not matchesIdentity(base) then
+    fail('ゲームメモリ構成が変化しました。再実行してください。')
   end
 end
+
+-- XAから元の命令を検索し、アドレス末尾が240の全件を対象にする。
+-- LDR D0, [X19,#0x38] = FD401E60h (60 1E 40 FD)
+-- MOV W0, #0          = 52800000h (00 00 80 52)
+-- CMP W8, W8          = 6B08011Fh (1F 01 08 6B)
+-- 「先頭の1つ下」は、最小アドレスの検索結果から+4バイト。
+local function prepareInstantClear()
+  local feature
+  for _, f in ipairs(FEATURES) do
+    if f.dynamic then feature = f break end
+  end
+  if not feature then fail('即クリアの項目がありません。') end
+  if #feature.patches > 0 then return end
+  guard()
+  local previousRanges = gg.getRanges()
+  local ok, result = pcall(function()
+    gg.clearResults()
+    gg.setRanges(gg.REGION_CODE_APP)
+    if gg.searchNumber('FD401E60h', gg.TYPE_DWORD, false,
+        gg.SIGN_EQUAL, 0, -1) ~= true then
+      fail('即クリア：元の命令を検索できませんでした。')
+    end
+    if gg.getResultsCount() == 0 then
+      fail('即クリア：XAに元の命令が見つかりません。すでに変更済みの場合は、元の状態へ戻して再実行してください。')
+    end
+    if gg.refineAddress('240', 0xFFF, gg.TYPE_DWORD,
+        gg.SIGN_EQUAL, 0, -1) ~= true then
+      fail('即クリア：アドレスマスクで絞り込めませんでした。')
+    end
+    local count = gg.getResultsCount()
+    if count == 0 then
+      fail('即クリア：アドレス末尾が240の検索結果がありません。')
+    end
+    local found = gg.getResults(count)
+    if type(found) ~= 'table' or #found ~= count then
+      fail('即クリア：検索結果を取得できませんでした。')
+    end
+    table.sort(found, function(a, b) return a.address < b.address end)
+    local addresses, used = {}, {}
+    for i, v in ipairs(found) do
+      if type(v.address) ~= 'number' or v.address <= 0
+          or v.address % 0x1000 ~= 0x240 or used[v.address] then
+        fail('即クリア：検索結果のアドレスが不正です。')
+      end
+      addresses[i], used[v.address] = v.address, true
+    end
+    local nextAddress = found[1].address + 4
+    addresses[#addresses + 1], used[nextAddress] = nextAddress, true
+    -- 既存機能や対象確認用の命令と重なる場合は書き込まない。
+    for _, f in ipairs(FEATURES) do
+      for _, p in ipairs(f.patches) do
+        if used[base + p.rva] then
+          fail('即クリア：既存機能と変更先が重なっています。')
+        end
+      end
+    end
+    for _, pair in ipairs(IDENTITY) do
+      if used[base + pair[1]] then
+        fail('即クリア：対象確認用の命令と変更先が重なっています。')
+      end
+    end
+    guard()
+    local words = readWords(addresses)
+    local patches = {}
+    for i, v in ipairs(found) do
+      if words[i] ~= 0xFD401E60 then
+        fail('即クリア：検索後に元の命令が変わったため中止しました。')
+      end
+      patches[#patches + 1] = {
+        rva = v.address - base, off = words[i], on = 0x52800000
+      }
+    end
+    patches[#patches + 1] = {
+      rva = nextAddress - base, off = words[#addresses], on = 0x6B08011F
+    }
+    return patches
+  end)
+  local restored, restoreError = pcall(gg.setRanges, previousRanges)
+  if not ok then fail(result) end
+  if not restored then
+    fail('検索範囲を元に戻せませんでした：' .. tostring(restoreError))
+  end
+  guard()
+  feature.patches = result
+end
+
 
 local function modeCount(feature)
   if feature.modes then
     if type(feature.modes) ~= 'table' or #feature.modes < 1 then
-      fail('機能の設定が不正です。')
+      fail('機能が正しくありません。')
     end
     return #feature.modes
   end
@@ -351,7 +438,7 @@ local function modeWord(feature, patch, mode)
   elseif type(patch.on) == 'table' then value = patch.on[mode]
   elseif mode == 1 then value = patch.on end
   if type(value) ~= 'number' or value ~= math.floor(value) or value < 0 or value >= UINT32 then
-    fail(feature.name .. '：変更する命令の設定が不正です。')
+    fail(feature.name .. '：変更する命令が不正です。')
   end
   return value
 end
@@ -378,7 +465,7 @@ local function inspect()
       cursor = cursor + 1
       values[j] = word
       if not knownWord(f, p, word) then
-        fail(f.name .. '：元の命令と一致しません。ほかの変更を解除して再実行してください。')
+        fail(f.name .. '：元の命令と一致しません。その他の変更を解除して再実行してください。')
       end
     end
     local state = 'partial'
@@ -436,7 +523,7 @@ local function transaction(changes, skipInspect, preflight)
   end)
   local rollbackError = nil
   if not ok and writeAttempted then
-    local rolled, reason = pcall(function()
+    local rolledBack, reason = pcall(function()
       guard()
       local addresses = {}
       for i, change in ipairs(changes) do addresses[i] = change.address end
@@ -453,11 +540,11 @@ local function transaction(changes, skipInspect, preflight)
       end
       if #restore > 0 then writeChecked(restore) end
     end)
-    if not rolled then rollbackError = tostring(reason) end
+    if not rolledBack then rollbackError = tostring(reason) end
   end
   local resumeError = nil
   if pausedHere and rollbackError then
-    resumeError = '命令を完全に復元できなかったため、ゲームは一時停止のままです。復元またはゲームの再起動を行ってください。'
+    resumeError = '命令を完全に復元できなかったので、ゲームは一時停止したままです。復元またはゲームの再起動を行ってください。'
   elseif pausedHere then
     local same = pcall(target)
     if same then
@@ -482,7 +569,11 @@ local function setMode(index, mode)
   local f = FEATURES[index]
   if not f or type(mode) ~= 'number' or mode ~= math.floor(mode)
     or mode < 0 or mode > modeCount(f) then
-    fail('選択した設定が不正です。')
+    fail('設定が正しくありません。')
+  end
+  if f.dynamic and mode > 0 then
+    prepareInstantClear()
+    inspect()
   end
   local changes = {}
   for j, p in ipairs(f.patches) do
@@ -502,15 +593,15 @@ local function toggle(index)
   setMode(index, states[index] == 0 and 1 or 0)
 end
 
--- Insert after toggle() and before allOff()/menu().
 local function allOn()
+  prepareInstantClear()
   inspect()
   local addresses, before, changes = {}, {}, {}
   for i, f in ipairs(FEATURES) do
     local mode = f.allOnMode or modeCount(f)
     if type(mode) ~= 'number' or mode ~= math.floor(mode)
       or mode < 1 or mode > modeCount(f) then
-      fail(f.name .. '：すべてONの設定が不正です。')
+      fail(f.name .. '：すべてONのモードが不正です。')
     end
     for j, p in ipairs(f.patches) do
       local address, current = base + p.rva, snapshots[i][j]
@@ -529,12 +620,12 @@ local function allOn()
       local actual = readWords(addresses)
       for i, value in ipairs(actual) do
         if value ~= before[i] then
-          fail('変更前の命令が変わったため、すべてONを中止しました。')
+          fail('変更前の命令が変わったので、すべてONを中止しました。')
         end
       end
     end)
   end
-  gg.toast('すべての機能をONにしました。')
+  gg.toast('すべてONにしました。')
   return true
 end
 
@@ -576,19 +667,19 @@ local function menu()
     inspect()
     local labels = {}
     for i, f in ipairs(FEATURES) do
-      local status = states[i] == 'partial' and '🟠 タップで復元　'
-        or (states[i] ~= 0 and ('🟢 ' .. (f.modes and f.modes[states[i]] or 'ON') .. '　') or '🔴 OFF　')
+      local status = states[i] == 'partial' and '🟠タップで復元'
+        or (states[i] ~= 0 and ('🟢 ' .. (f.modes and f.modes[states[i]] or 'ON') .. ' ') or '🔴 OFF ')
       labels[i] = status .. f.name
     end
     labels[#FEATURES + 1] = 'すべてON'
-    labels[#FEATURES + 2] = 'すべてOFF'
+    labels[#FEATURES + 2] = 'すべてオフ'
     labels[#FEATURES + 3] = '閉じる'
     labels[#FEATURES + 4] = '終了（すべてOFF）'
     local choice = gg.choice(labels, nil, 'ボク釣りメニュー')
     if choice == nil or choice == #FEATURES + 3 then return false end
     local done = false
     local ok, err = pcall(function()
-      if choice == #FEATURES + 4 then allOff(); done = true
+      if choice == #FEATURES + 4 then allOff() done = true
       elseif choice == #FEATURES + 1 then allOn()
       elseif choice == #FEATURES + 2 then allOff()
       elseif FEATURES[choice].modes and states[choice] ~= 'partial' then
